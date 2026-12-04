@@ -1,47 +1,41 @@
-import { Container } from "@/components/layout/container"
-import { Navbar } from "@/components/layout/navbar"
-import { Footer } from "@/components/layout/footer"
+import { SketchSectionNav } from "@/components/layout/sketch-section-nav"
+import Link from "next/link"
 
-/**
- * The frame every page sits in: a full-bleed sticky nav, then the 715px
- * column marked by two full-height rails. The rails are what make the
- * column read as a physical sheet rather than a centred blob.
- */
+import { Footer } from "@/components/layout/footer"
+import { profile } from "@/lib/content/profile"
+import { sectionIds } from "@/lib/content/site"
+
+const sections: [string, string][] = [
+  ["Home", "home"],
+  ["About", sectionIds.about],
+  ["Skills", sectionIds.stack],
+  ["Projects", sectionIds.projects],
+  ["Achievements", sectionIds.achievements],
+  ["Experience & Leadership", sectionIds.experience],
+  ["Connect", sectionIds.connect],
+]
+
 export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
-    <div className="min-h-dvh">
-      <a
-        href="#main"
-        className="focus:bg-background focus:ring-ring/50 sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-md focus:border focus:px-3 focus:py-2 focus:text-sm focus:ring-[3px]"
-      >
-        Skip to content
-      </a>
-
-      <Navbar />
-
-      <Container>
-        <div className="relative">
-          <div
-            aria-hidden
-            className="border-border pointer-events-none absolute top-0 bottom-0 z-0 hidden border-r md:-left-6 md:block md:w-6 dark:opacity-60"
-          />
-          <div
-            aria-hidden
-            className="border-border pointer-events-none absolute top-0 bottom-0 z-0 hidden border-l md:-right-6 md:block md:w-6 dark:opacity-60"
-          />
-
-          <div id="main" className="relative z-10">
-            {children}
-            <Footer />
-          </div>
+    <div className="sketch-site">
+      <a href="#main" className="sr-only focus:not-sr-only">Skip to content</a>
+      <aside className="sketch-sidebar">
+        <Link href="/#home" className="sketch-monogram" aria-label="Ishwar Suthar home">IS</Link>
+        <SketchSectionNav sections={sections} />
+      </aside>
+      <div className="sketch-content">
+        <header className="sketch-topbar">
+          <Link href="/#home">{profile.name}</Link>
+          <nav aria-label="Main navigation">
+            <Link href="/projects">Projects</Link>
+            <Link href="/contact" className="sketch-button sketch-button-small">Contact Me</Link>
+          </nav>
+        </header>
+        <div id="main">
+          {children}
+          <Footer />
         </div>
-      </Container>
-
-      {/* Softens the bottom edge so content fades out rather than clipping. */}
-      <div
-        aria-hidden
-        className="from-background pointer-events-none fixed inset-x-0 bottom-0 z-40 h-10 bg-linear-to-t to-transparent backdrop-blur-[5px] select-none [mask-image:linear-gradient(to_top,black_10%,transparent)] dark:[mask-image:linear-gradient(to_top,black_20%,transparent)]"
-      />
+      </div>
     </div>
   )
 }

@@ -1,48 +1,43 @@
-import { HatchRule } from "@/components/layout/rules"
-import { InteractiveDots } from "@/components/home/interactive-dots"
-import { Hero } from "@/components/home/hero"
-import { About } from "@/components/home/about"
+import { CrescentObject } from "@/components/home/crescent-object"
+import Link from "next/link"
+import { ArrowDownRight, ArrowUpRight } from "lucide-react"
+
+import { Achievements } from "@/components/home/milestones"
 import { Connect } from "@/components/home/connect"
 import { ExperienceSection } from "@/components/home/experience"
 import { ProjectsSection } from "@/components/home/projects-section"
 import { Stack } from "@/components/home/stack"
-import { GitHubActivity } from "@/components/home/github-activity"
-import { Achievements } from "@/components/home/milestones"
-import { SkillsVenn } from "@/components/common/skills-venn"
-import { CTA } from "@/components/home/cta"
+import { profile } from "@/lib/content/profile"
 
 export default function HomePage() {
   return (
-    <main>
-      <InteractiveDots className="screen-line-bottom h-24 w-full sm:h-32" />
-      <Hero />
+    <main id="home" className="sketch-home">
+      <section className="sketch-hero" aria-labelledby="intro-title">
+        <CrescentObject />
+        <div className="sketch-intro">
+          <p className="sketch-greeting">Hey, I’m Ishwar.</p>
+          <h1 id="intro-title">Full-stack developer<span>.</span></h1>
+          <p>I’m a B.Tech student at IIT Jodhpur. I build developer tools, web applications, and experiments with generative AI.</p>
+          <div className="sketch-actions">
+            <Link href="/#projects" className="sketch-button">View projects <ArrowDownRight size={17} aria-hidden="true" /></Link>
+            <Link href="/contact" className="sketch-text-link">Contact me <ArrowUpRight size={16} aria-hidden="true" /></Link>
+          </div>
+        </div>
+      </section>
 
-      <HatchRule />
-      <About />
-
-      <HatchRule />
-      <Connect />
-
-      <HatchRule />
-      <ExperienceSection />
-
-      <HatchRule />
-      <GitHubActivity />
-
-      <HatchRule />
-      <ProjectsSection />
-
-      <HatchRule />
+      <section className="sketch-about" aria-labelledby="about">
+        <h2 id="about">About</h2>
+        <div>
+          <p>I study Bioengineering at IIT Jodhpur and work across full-stack development and machine learning. I’m interested in making developer tools easier to use, from sharing a terminal in the browser with Aether to turning plain-English requests into structured plans with Cmdora.</p>
+          <p>I also apply machine learning to biological data. My genomics project uses features from histopathology reports to predict tumor mutation status.</p>
+        </div>
+      </section>
       <Stack />
-
-      <HatchRule />
+      <ProjectsSection />
       <Achievements />
-
-      {/* Brings its own rule; the CTA sits inside its frame, with no
-          divider between the circles and the invitation. */}
-      <SkillsVenn>
-        <CTA />
-      </SkillsVenn>
+      <ExperienceSection />
+      <Connect />
+      <div className="sketch-resume"><a href={profile.resumeUrl}>Download résumé <ArrowUpRight size={16} aria-hidden="true" /></a></div>
     </main>
   )
 }
