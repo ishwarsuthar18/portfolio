@@ -19,7 +19,7 @@ export const profile = {
   "email": "ishwar.suthar024@gmail.com",
   "academicEmail": "b24bb1013@iitj.ac.in",
   "githubUrl": "https://github.com/ishwarsuthar18",
-  "linkedinUrl": "",
+  "linkedinUrl": "https://www.linkedin.com/in/ishwar-suthar-4aa21a322",
   "resumeUrl": "/resume-ishwar.pdf",
   "contactUrl": "/contact",
   "availability": "Let's connect"
@@ -47,17 +47,17 @@ export const education = [
 
 export const bio: { text: string; strong?: string[] }[] = [
   {
-    "text": "I'm Ishwar, a B.Tech Bioengineering student at IIT Jodhpur (2024–2028), exploring machine learning for biological data, language and scientific computing.",
+    "text": "I'm Ishwar, a B.Tech Bioengineering student at IIT Jodhpur (2024–2028), building developer tools and applying machine learning to biological data.",
     "strong": [
       "B.Tech Bioengineering",
       "IIT Jodhpur"
     ]
   },
   {
-    "text": "I work with React, Node.js, Express.js and MongoDB for web development, and Python, TensorFlow and Scikit-learn to prepare data, train models and evaluate predictions.",
+    "text": "I use React and Node.js to build web tools like Aether, and Python to build command-line tools and train machine learning models.",
     "strong": [
-      "React, Node.js, Express.js and MongoDB",
-      "Python, TensorFlow and Scikit-learn"
+      "React and Node.js",
+      "Python"
     ]
   },
   {

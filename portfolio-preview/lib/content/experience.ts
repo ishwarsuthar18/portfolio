@@ -20,14 +20,6 @@ export const experiences: Experience[] = [
     "description": "Coordinated football tournament operations, managed volunteers and supported smooth event execution."
   },
   {
-    "id": "prometeo-robowars",
-    "logo": "/leadership/prometeo.png",
-    "company": "Prometeo · Robowars",
-    "role": "Assistant Head",
-    "location": "IIT Jodhpur",
-    "description": "Managed competition logistics and coordinated participants and volunteers for Robowars."
-  },
-  {
     "id": "ignus-publicity",
     "logo": "/leadership/ignus.png",
     "company": "Ignus · Publicity Team",
