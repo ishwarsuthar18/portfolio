@@ -19,6 +19,10 @@ export const stack: StackCategory[] = [
       {
         "title": "JavaScript",
         "icon": "javascript"
+      },
+      {
+        "title": "TypeScript",
+        "icon": "typescript"
       }
     ]
   },
@@ -37,6 +41,14 @@ export const stack: StackCategory[] = [
       {
         "title": "Tailwind CSS",
         "icon": "tailwindcss"
+      },
+      {
+        "title": "HTML",
+        "icon": "html5"
+      },
+      {
+        "title": "CSS",
+        "icon": "css"
       }
     ]
   },
@@ -67,6 +79,10 @@ export const stack: StackCategory[] = [
       {
         "title": "MySQL",
         "icon": "mysql"
+      },
+      {
+        "title": "Redis",
+        "icon": "redis"
       },
       {
         "title": "WebSockets",
@@ -165,6 +181,10 @@ export const stack: StackCategory[] = [
       {
         "title": "Vercel",
         "icon": "vercel"
+      },
+      {
+        "title": "Docker",
+        "icon": "docker"
       }
     ]
   }
