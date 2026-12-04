@@ -14,10 +14,32 @@ export type Project = {
 // Add only verified project URLs.
 export const projects: Project[] = [
   {
+    slug: "aether",
+    title: "Aether",
+    subheading: "Browser-based terminal access",
+    description: "A peer-to-peer terminal sharing tool that connects a Node.js CLI to a React viewer over WebRTC. Pair a Windows or Linux terminal with the browser using a six-digit code.",
+    image: "/project-images/aether.png",
+    links: {
+      website: "https://my-aether-theta.vercel.app/",
+      github: "https://github.com/ishwarsuthar18/my-aether",
+    },
+    technologies: ["Node.js", "TypeScript", "WebRTC", "React"],
+    status: "live",
+  },
+  {
+    slug: "cmdora",
+    title: "Cmdora",
+    subheading: "LLM-assisted developer CLI",
+    description: "A Python CLI that uses Google Gemini to turn natural-language requests into structured execution plans. It validates plans with Pydantic and supports dry runs, approval prompts and local execution history.",
+    image: "/project-images/cmdora.png",
+    links: {},
+    technologies: ["Python", "Google Gemini API", "Pydantic", "SQLite", "pytest"],
+  },
+  {
     "slug": "genomic-alteration-prediction",
     "title": "Genomic Alteration Prediction",
     "subheading": "Histopathology report analysis",
-    "description": "An AI pipeline for predicting genomic alterations from histopathology reports. Aligned TCGA mutation and clinical datasets, engineered features and trained models to explore applications in precision medicine.",
+    "description": "A machine learning pipeline that predicts tumor genomic alterations from histopathology reports. Matched clinical records with TCGA mutation data and trained models on features from pathology reports.",
     "image": "/project-images/genomic-alteration-prediction.png",
     "links": {},
     "technologies": [

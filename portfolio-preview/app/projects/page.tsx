@@ -9,7 +9,7 @@ import {
 } from "@/lib/content/site"
 
 const description =
-  "AI and machine learning projects by Ishwar Suthar, covering genomic prediction, tweet sentiment analysis and neural differential equation solvers."
+  "Software and machine learning projects by Ishwar Suthar, covering terminal sharing, developer tooling, genomic prediction, sentiment analysis and neural differential equations."
 
 export const metadata: Metadata = {
   title: "Projects",
