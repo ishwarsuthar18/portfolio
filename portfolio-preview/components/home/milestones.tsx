@@ -1,6 +1,4 @@
-import { SectionHeading } from "@/components/layout/section-heading"
 import { achievements } from "@/lib/content/milestones"
-import { sectionIds } from "@/lib/content/site"
 
 function Row({
   title,
@@ -43,20 +41,17 @@ function Row({
   )
 }
 
-export function Achievements() {
+export function AchievementList() {
   return (
-    <section aria-labelledby={sectionIds.achievements}>
-      <SectionHeading id={sectionIds.achievements}>Achievements</SectionHeading>
-      <ul className="pt-px">
-        {achievements.map((item) => (
-          <Row
-            key={item.title}
-            title={item.title}
-            meta={item.date}
-            description={item.description}
-          />
-        ))}
-      </ul>
-    </section>
+    <ul className="pt-px">
+      {achievements.map((item) => (
+        <Row
+          key={item.title}
+          title={item.title}
+          meta={item.date}
+          description={item.description}
+        />
+      ))}
+    </ul>
   )
 }

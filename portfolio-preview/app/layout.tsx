@@ -140,7 +140,7 @@ export default function RootLayout({
             <MotionProvider>
               <UiFeedbackProvider>
                 <LenisSmoothScroll />
-                <UserCursor name="hi" />
+                <UserCursor color="#18181b" showLabel={false} />
                 <SiteShell>{children}</SiteShell>
               </UiFeedbackProvider>
             </MotionProvider>

@@ -10,8 +10,7 @@ const sections: [string, string][] = [
   ["About", sectionIds.about],
   ["Skills", sectionIds.stack],
   ["Projects", sectionIds.projects],
-  ["Achievements", sectionIds.achievements],
-  ["Experience & Leadership", sectionIds.experience],
+  ["Achievements & Leadership", sectionIds.achievements],
   ["Connect", sectionIds.connect],
 ]
 
@@ -25,7 +24,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       </aside>
       <div className="sketch-content">
         <header className="sketch-topbar">
-          <Link href="/#home">{profile.name}</Link>
+          <Link href="/#home" className="sketch-wordmark">{profile.name}</Link>
           <nav aria-label="Main navigation">
             <Link href="/projects">Projects</Link>
             <Link href="/contact" className="sketch-button sketch-button-small">Contact Me</Link>

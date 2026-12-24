@@ -2,7 +2,6 @@ import { CrescentObject } from "@/components/home/crescent-object"
 import Link from "next/link"
 import { ArrowDownRight, ArrowUpRight } from "lucide-react"
 
-import { Achievements } from "@/components/home/milestones"
 import { Connect } from "@/components/home/connect"
 import { ExperienceSection } from "@/components/home/experience"
 import { ProjectsSection } from "@/components/home/projects-section"
@@ -34,7 +33,6 @@ export default function HomePage() {
       </section>
       <Stack />
       <ProjectsSection />
-      <Achievements />
       <ExperienceSection />
       <Connect />
       <div className="sketch-resume"><a href={profile.resumeUrl}>Download résumé <ArrowUpRight size={16} aria-hidden="true" /></a></div>

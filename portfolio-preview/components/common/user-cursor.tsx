@@ -229,8 +229,8 @@ export function UserCursor({
           <path
             d="M5 3 L23 14 L14 16 L11 24 Z"
             fill={color}
-            stroke="rgba(0,0,0,0.18)"
-            strokeWidth={0.6}
+            stroke="#fff"
+            strokeWidth={1.15}
             strokeLinejoin="round"
           />
         </svg>

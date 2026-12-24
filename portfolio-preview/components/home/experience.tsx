@@ -1,5 +1,6 @@
 import Image from "next/image"
 
+import { AchievementList } from "@/components/home/milestones"
 import { SectionHeading } from "@/components/layout/section-heading"
 import { experiences, type Experience } from "@/lib/content/experience"
 import { sectionIds } from "@/lib/content/site"
@@ -64,11 +65,12 @@ function ExperienceRow({ experience }: { experience: Experience }) {
 
 export function ExperienceSection() {
   return (
-    <section aria-labelledby={sectionIds.experience}>
-      <SectionHeading id={sectionIds.experience} className="pb-2">
-        Experience & Leadership
+    <section aria-labelledby={sectionIds.achievements}>
+      <SectionHeading id={sectionIds.achievements} className="pb-2">
+        Achievements, Experience & Leadership
       </SectionHeading>
-      <ul className="space-y-5 px-4 py-5 sm:px-6">
+      <AchievementList />
+      <ul id={sectionIds.experience} aria-label="Experience and leadership" className="space-y-5 px-4 py-5 sm:px-6">
         {experiences.map((experience) => (
           <ExperienceRow key={experience.id} experience={experience} />
         ))}

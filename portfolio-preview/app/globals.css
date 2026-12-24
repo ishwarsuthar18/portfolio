@@ -460,7 +460,8 @@
   inset: 0 auto 0 0;
   width: var(--sketch-sidebar);
   padding: 2rem 1.35rem;
-  background: #fff;
+  --sidebar-surface: #fff;
+  background: var(--sidebar-surface);
   border-right: 1px solid var(--sketch-line);
   overflow-y: auto;
 }
@@ -471,22 +472,22 @@
   margin: 0 0 3.5rem .7rem;
   place-items: center;
   border-radius: .95rem;
-  background: var(--sketch-ink);
-  color: white;
+  background: #f5f5f5;
+  color: #171717;
   font-weight: 750;
 }
 .sketch-sidebar nav {
   position: relative;
   display: grid;
   gap: .15rem;
-  border-left: 1px solid #c5c4de;
+  border-left: 1px solid #d4d4d4;
   margin-left: .7rem;
 }
 .sketch-sidebar nav a {
   position: relative;
   padding: .75rem .9rem;
   font-size: .92rem;
-  color: var(--sketch-muted);
+  color: #333;
 }
 .sketch-sidebar nav a::before {
   position: absolute;
@@ -494,12 +495,12 @@
   width: .38rem;
   height: .38rem;
   border-radius: 50%;
-  background: #9692be;
+  background: #9b9b9b;
   inset: calc(50% - .19rem) auto auto -.22rem;
 }
 .sketch-sidebar nav a:hover, .sketch-sidebar nav a:focus-visible {
-  color: var(--sketch-accent);
-  background: #e3e1f7;
+  color: #171717;
+  background: #f4f4f4;
 }
 .sketch-content { margin-left: var(--sketch-sidebar); }
 .sketch-topbar {
@@ -514,6 +515,12 @@
   border-bottom: 1px solid var(--sketch-line);
   background: var(--sketch-paper);
   font-weight: 750;
+}
+.sketch-wordmark {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.16rem, 2.4vw, 1.65rem);
+  letter-spacing: -.04em;
+  line-height: 1.1;
 }
 .sketch-topbar nav, .sketch-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; }
 .sketch-button,
@@ -531,12 +538,12 @@
   line-height: 1.25;
 }
 .sketch-button {
-  background: #211f2a;
+  background: #171717;
   color: #fff;
-  border-color: #211f2a;
+  border-color: #171717;
   box-shadow: 0 3px 0 #0e0d13;
 }
-.sketch-button:hover { background: #373341; }
+.sketch-button:hover { background: #333; }
 .sketch-button:active { box-shadow: none; }
 .sketch-button-small { min-height: 2.5rem; padding: .5rem .9rem; }
 .sketch-intro .sketch-text-link {
@@ -661,8 +668,8 @@
 }
 
 .sketch-sidebar nav a[aria-current="location"] {
-  background: #dedbf5;
-  color: #302780;
+  background: #eaeaea;
+  color: #171717;
   font-weight: 750;
   border-radius: 0 .6rem .6rem 0;
 }
@@ -670,13 +677,13 @@
   width: .68rem;
   height: .68rem;
   inset: calc(50% - .34rem) auto auto -.37rem;
-  background: #4c3db4;
-  box-shadow: 0 0 0 .2rem #fff;
+  background: #171717;
+  box-shadow: 0 0 0 .2rem var(--sidebar-surface);
 }
 @media (max-width: 720px) {
   .sketch-sidebar nav a[aria-current="location"] {
     border-radius: .5rem;
-    box-shadow: inset 0 -2px #4c3db4;
+    box-shadow: inset 0 -2px #171717;
   }
 }
 
