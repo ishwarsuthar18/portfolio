@@ -6,7 +6,6 @@ import { Connect } from "@/components/home/connect"
 import { ExperienceSection } from "@/components/home/experience"
 import { ProjectsSection } from "@/components/home/projects-section"
 import { Stack } from "@/components/home/stack"
-import { profile } from "@/lib/content/profile"
 
 export default function HomePage() {
   return (
@@ -35,7 +34,6 @@ export default function HomePage() {
       <ProjectsSection />
       <ExperienceSection />
       <Connect />
-      <div className="sketch-resume"><a href={profile.resumeUrl}>Download résumé <ArrowUpRight size={16} aria-hidden="true" /></a></div>
     </main>
   )
 }

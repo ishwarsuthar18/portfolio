@@ -5,7 +5,6 @@ import { useRouter } from "next/navigation"
 import { useTheme } from "next-themes"
 import {
   ArrowUpRight,
-  FileText,
   Home,
   Laptop,
   Mail,
@@ -50,7 +49,6 @@ const external = [
     href: profile.linkedinUrl,
     icon: LinkedInIcon,
   },
-  { name: "Resume", href: profile.resumeUrl, icon: FileText },
   { name: "Email", href: `mailto:${profile.email}`, icon: Mail },
 ]
 

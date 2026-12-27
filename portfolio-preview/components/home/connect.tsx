@@ -1,7 +1,8 @@
 import Link from "next/link"
-import { FileText, Mail, Send } from "lucide-react"
+import { Mail, Send } from "lucide-react"
 
 import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons/brand"
+import { ResumeButton } from "@/components/home/resume-button"
 import { SectionHeading } from "@/components/layout/section-heading"
 import { contactButtonClass } from "@/lib/button-styles"
 import { cn } from "@/lib/utils"
@@ -12,7 +13,6 @@ const icons: Record<
   SocialLink["icon"],
   React.ComponentType<{ className?: string }>
 > = {
-  resume: FileText,
   send: Send,
   github: GitHubIcon,
   linkedin: LinkedInIcon,
@@ -35,6 +35,7 @@ export function Connect() {
           wide enough for the longest label. Labels truncate rather than
           widen their cell, so the columns stay matched either way. */}
       <ul className="grid grid-cols-3 gap-2 px-4 py-5 sm:px-5 md:grid-cols-6">
+        <li className="flex min-w-0"><ResumeButton /></li>
         {socialLinks.map((item) => {
           const Icon = icons[item.icon]
 

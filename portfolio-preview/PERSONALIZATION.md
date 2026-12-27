@@ -14,7 +14,6 @@ The visible page height changes with the amount of verified content (three campu
 
 ## Assets
 
-- Added an unchanged copy of the supplied PDF as `public/resume-ishwar.pdf`; SHA-256 matches the original.
 - Added `avatar-initials.svg`, `avatar-placeholder.svg` and `project-placeholder.svg` as neutral placeholders.
 - Replaced favicon content and the Open Graph preview with Ishwar's identity.
 - Removed the old owner's portrait/avatar, company logos, project screenshots and unused personal image from public output. Git history retains the originals.
@@ -84,7 +83,6 @@ The existing lint script invokes unsupported `next lint`; no ESLint configuratio
 - `public/portfolio-web-preview.png`
 - `public/pratham.png`
 - `public/project-placeholder.svg`
-- `public/resume-ishwar.pdf`
 - `public/stealth.jpeg`
 
 ## Final production results

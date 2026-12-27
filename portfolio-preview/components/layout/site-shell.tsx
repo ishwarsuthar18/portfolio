@@ -19,12 +19,14 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
     <div className="sketch-site">
       <a href="#main" className="sr-only focus:not-sr-only">Skip to content</a>
       <aside className="sketch-sidebar">
-        <Link href="/#home" className="sketch-monogram" aria-label="Ishwar Suthar home">IS</Link>
         <SketchSectionNav sections={sections} />
       </aside>
       <div className="sketch-content">
         <header className="sketch-topbar">
-          <Link href="/#home" className="sketch-wordmark">{profile.name}</Link>
+          <Link href="/#home" className="sketch-wordmark">
+            <span className="sketch-monogram" aria-hidden="true">IS</span>
+            <span>{profile.name.toUpperCase()}</span>
+          </Link>
           <nav aria-label="Main navigation">
             <Link href="/projects">Projects</Link>
             <Link href="/contact" className="sketch-button sketch-button-small">Contact Me</Link>

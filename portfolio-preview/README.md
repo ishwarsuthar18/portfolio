@@ -22,7 +22,6 @@ Next.js 15 App Router, React 19, Tailwind CSS v4, Framer Motion, Lenis and Nodem
 - `lib/content/stack.ts`: resume skills, including technologies explicitly used in projects.
 - `lib/content/milestones.ts`: the LeetCode milestone.
 - `lib/content/site.ts`: metadata, canonical URL, areas of focus and footer.
-- `public/resume-ishwar.pdf`: unchanged copy of the supplied resume. It includes the contact information present in the original PDF.
 
 The initials avatar, photo silhouette and project preview are neutral placeholders. Replace `public/avatar-initials.svg`, `public/avatar-placeholder.svg` and `public/project-placeholder.svg` (or update the content paths) when real assets are available. Update the avatar alt text and switch label in `profile.ts` when adding a photo. The social preview at `public/portfolio-web-preview.png` contains Ishwar's identity.
 

@@ -20,7 +20,6 @@ export const profile = {
   "academicEmail": "b24bb1013@iitj.ac.in",
   "githubUrl": "https://github.com/ishwarsuthar18",
   "linkedinUrl": "https://www.linkedin.com/in/ishwar-suthar-4aa21a322",
-  "resumeUrl": "/resume-ishwar.pdf",
   "contactUrl": "/contact",
   "availability": "Let's connect"
 } as const
@@ -69,10 +68,9 @@ export type SocialLink = {
   name: string
   href?: string
   isExternal: boolean
-  icon: "resume" | "mail" | "github" | "linkedin" | "x" | "send"
+  icon: "mail" | "github" | "linkedin" | "x" | "send"
 }
 export const socialLinks: SocialLink[] = [
-  { name: "Resume", href: profile.resumeUrl, isExternal: true, icon: "resume" },
   { name: "Contact", href: profile.contactUrl, isExternal: false, icon: "send" },
   { name: "GitHub", href: profile.githubUrl, isExternal: true, icon: "github" },
   { name: "LinkedIn", href: profile.linkedinUrl || undefined, isExternal: true, icon: "linkedin" },

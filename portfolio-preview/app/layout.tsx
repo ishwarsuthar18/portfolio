@@ -133,8 +133,7 @@ export default function RootLayout({
         <ErrorBoundary>
           <ThemeProvider
             attribute="class"
-            defaultTheme="system"
-            enableSystem
+            forcedTheme="dark"
             disableTransitionOnChange
           >
             <MotionProvider>

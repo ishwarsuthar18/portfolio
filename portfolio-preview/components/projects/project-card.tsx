@@ -5,12 +5,12 @@ import Image from "next/image"
 import { GitHubIcon } from "@/components/icons/brand"
 
 import { TechIcon, slugForTech } from "@/components/common/tech-icon"
-import { chipClass } from "@/lib/button-styles"
+import { chipClass, contactButtonClass } from "@/lib/button-styles"
 import type { Project } from "@/lib/content/projects"
 import { cn } from "@/lib/utils"
 
 /** The skill badge, trimmed a little to sit on the title's line. */
-const projectButtonClass = cn(chipClass, "gap-1 px-1.5 py-0.5")
+const projectButtonClass = cn(contactButtonClass, "gap-1 px-1.5 py-0.5")
 
 /**
  * Projects with a clip show it in place of the still on hover or focus.
