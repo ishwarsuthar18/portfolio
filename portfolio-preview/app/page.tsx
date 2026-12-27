@@ -27,7 +27,7 @@ export default function HomePage() {
       <section className="sketch-about" aria-labelledby="about">
         <h2 id="about">About</h2>
         <div>
-          <p>I study Bioengineering at IIT Jodhpur and work across full-stack development and machine learning. I’m interested in making developer tools easier to use, from sharing a terminal in the browser with Aether to turning plain-English requests into structured plans with Cmdora.</p>
+          <p>I study Bioengineering at IIT Jodhpur and work across full-stack development and machine learning. I’m interested in making developer tools easier to use, from sharing a terminal in the browser with Aether to turning plain-English requests into structured plans with NLSE.</p>
           <p>I also apply machine learning to biological data. My genomics project uses features from histopathology reports to predict tumor mutation status.</p>
         </div>
       </section>

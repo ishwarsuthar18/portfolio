@@ -28,11 +28,11 @@ export const projects: Project[] = [
   },
   {
     slug: "cmdora",
-    title: "Cmdora",
+    title: "NLSE",
     subheading: "LLM-assisted developer CLI",
     description: "A Python CLI that uses Google Gemini to turn natural-language requests into structured execution plans. It validates plans with Pydantic and supports dry runs, approval prompts and local execution history.",
     image: "/project-images/cmdora.png",
-    links: {},
+    links: { github: "https://github.com/ishwarsuthar18/NLCE" },
     technologies: ["Python", "Google Gemini API", "Pydantic", "SQLite", "pytest"],
   },
   {
