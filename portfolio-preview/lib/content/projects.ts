@@ -36,6 +36,19 @@ export const projects: Project[] = [
     technologies: ["Python", "Google Gemini API", "Pydantic", "SQLite", "pytest"],
   },
   {
+    slug: "warddesk",
+    title: "WardDesk",
+    subheading: "Hospital information management system (HIMS)",
+    description: "A hospital operations demo that connects patient registration, appointments, bed allocation, billing and discharge. Explore the workflow as a guest using fictional patient records.",
+    image: "/project-images/warddesk.png",
+    links: {
+      website: "https://warddesk-ishwarsuthar18.vercel.app/",
+      github: "https://github.com/ishwarsuthar18/HIMS",
+    },
+    technologies: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "React", "Tailwind CSS"],
+    status: "live",
+  },
+  {
     "slug": "genomic-alteration-prediction",
     "title": "Genomic Alteration Prediction",
     "subheading": "Histopathology report analysis",
